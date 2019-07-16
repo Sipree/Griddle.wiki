@@ -1,1 +1,1 @@
-Hi From BugHunter (Y) (takeovered) 👍 
+Hi From BugHunter (takeovered) 👍 
